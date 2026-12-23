@@ -11,6 +11,6 @@
 
 ## 포함된 오픈소스 · 글꼴
 
-- [FFmpeg](https://ffmpeg.org) (GPL v3, [소스](https://ffmpeg.org/download.html)) — 별도 실행 파일로 포함
+- [FFmpeg](https://ffmpeg.org) (GPL v2 이상, [소스](https://ffmpeg.org/download.html)) — 별도 실행 파일로 포함
 - [Qt / PySide6](https://doc.qt.io/qtforpython-6/) (LGPL v3), [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense), [Deno](https://deno.com) (MIT), [faster-whisper](https://github.com/SYSTRAN/faster-whisper) (MIT)
 - 글꼴: [Pretendard](https://github.com/orioncactus/pretendard) (SIL OFL 1.1), [Cafe24 PRO Slim · 써라운드 에어](https://fonts.cafe24.com) (© Cafe24), [신비는일곱살](http://sangsangfont.com) (© 상상토끼)
